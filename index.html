@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Pelancongan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>TravelExplore</h2>
+    <div>
+        <a href="#" onclick="showPage('home')">Home</a>
+        <a href="#" onclick="showPage('destinasi')">Destinasi</a>
+        <a href="#" onclick="showPage('hubungi')">Hubungi</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <h1>Teroka Keindahan Malaysia</h1>
+</div>
+
+<div id="home" class="page active container">
+    <h2>Selamat Datang</h2>
+
+    <img src="https://images.unsplash.com/photo-1488646953014-a94d2e430485"
+         alt="Pelancongan"
+         class="home-img">
+
+    <p>Ini adalah portal pelancongan sehenti anda.</p>
+
+    <div class="buttons">
+        <button onclick="showPage('destinasi')">Lihat Destinasi</button>
+        <button onclick="showPage('hubungi')">Hubungi Kami</button>
+        <button onclick="alert('Selamat datang!')">Explore</button>
+    </div>
+</div>
+
+<div id="destinasi" class="page container">
+    <h2>Senarai Destinasi</h2>
+    <div id="destinasi-container" class="grid"></div>
+</div>
+
+<div id="hubungi" class="page container">
+    <h2>Hubungi Kami</h2>
+
+    <form onsubmit="alert('Mesej dihantar!'); return false;">
+        <input type="text" placeholder="Nama" required>
+        <textarea placeholder="Mesej"></textarea>
+        <button type="submit">Hantar</button>
+    </form>
+</div>
+
+<footer>&copy; 2026 TravelExplore</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
